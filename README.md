@@ -6,6 +6,8 @@ ChatGPT, Claude & Co. arbeitest. Es läuft **komplett auf deinem PC**: **keine
 Cloud, keine Anmeldung, keine Administrator-Rechte**, und ohne Internet werden
 keine Daten verschickt.
 
+✨ **Neu:** Die Text-Komprimierung wurde durch modernste AI (z.B. Gemini) deutlich verbessert und schützt Code und Platzhalter nun noch intelligenter!
+
 ---
 
 ## ⬇️ Programm herunterladen
