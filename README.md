@@ -2,11 +2,18 @@
 
 **ContextCruncher** ist ein kleines Windows-Programm, das dir beim Kopieren, Ordnen
 und Verkleinern von Text und Screenshots hilft — praktisch, wenn du oft mit
-ChatGPT, Claude & Co. arbeitest. Es läuft **komplett auf deinem PC**: **keine
-Cloud, keine Anmeldung, keine Administrator-Rechte**, und ohne Internet werden
-keine Daten verschickt.
+ChatGPT, Claude & Co. arbeitest. Es läuft **auf deinem PC**: keine Anmeldung, keine
+Administrator-Rechte, keine Installation.
 
-✨ **Neu:** Die Text-Komprimierung wurde durch modernste AI (z.B. Gemini) deutlich verbessert und schützt Code und Platzhalter nun noch intelligenter!
+## Wohin dein Text geht
+
+Das entscheidest du. Für die Textverkleinerung kannst du
+
+- **einen eigenen Zugangsschlüssel** bei einem Anbieter deiner Wahl hinterlegen, oder
+- **ein Modell eintragen, das auf deinem Rechner läuft.**
+
+Das Programm bringt keinen Anbieter und keinen Schlüssel mit. Ohne eine solche
+Angabe verlässt kein Text deinen Rechner.
 
 ---
 
