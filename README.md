@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="icon.png" width="128" alt="ContextCruncher Logo">
+</div>
+
 # ContextCruncher
 
 **ContextCruncher** ist ein kleines Windows-Programm, das dir beim Kopieren, Ordnen
