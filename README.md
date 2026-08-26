@@ -59,6 +59,17 @@ kommt die Warnung nicht mehr.
 
 ---
 
+## ✨ Neu in Version 2.6.2
+
+Die **komplette Oberfläche wurde überarbeitet**: abgerundete Flächen, ruhigere
+Farben, einheitliche Schrift — in jedem Fenster und auch in der Browser-Erweiterung.
+Bedienung und Tastenkürzel bleiben **genau wie vorher**, es sieht nur aufgeräumter
+aus. Dazu kommen vier Stabilitäts-Korrekturen (unter anderem startet das Programm
+nicht mehr versehentlich doppelt, und die Textverkleinerung funktioniert jetzt auch
+hinter bestimmten Firmen-Proxys).
+
+---
+
 ## 🚀 Erste Schritte
 
 Nach dem Start läuft ContextCruncher **im Hintergrund**. Es öffnet kein Fenster,
