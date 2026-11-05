@@ -34,7 +34,8 @@ Eine KI kann nicht auf deinen Bildschirm schauen. Den Quest-Text im Spiel, die F
 <td>
 
 - **Text vom Bildschirm** lesen (OCR), auch aus Spielen, PDFs und Fehlerfenstern
-- **Screenshots** von Bereich, Fenster oder ganzem Bildschirm
+- **Screenshots** von Bereich, Fenster oder ganzem Bildschirm, ein Fenster einfach per Klick
+- **Lange Fenster** als ein Bild: Rex scrollt selbst, auch in Explorer und Einstellungen
 - **Ganze Webseiten** mit der Browser-Erweiterung
 - **Kopierte Dateien** als ein fertiger Textblock
 
@@ -49,8 +50,9 @@ Eine KI kann nicht auf deinen Bildschirm schauen. Den Quest-Text im Spiel, die F
 </td>
 <td>
 
-- **Sofort in der Zwischenablage**, bereit zum Einfügen
-- **Verlauf** mit Suche und angehefteten Einträgen
+- **Sofort in der Zwischenablage**, bereit zum Einfügen, eine IBAN gleich ohne Leerzeichen
+- **Ab in den Chat:** Bilder, Texte und Dateien im Korb sammeln und mit einem Klick ins Eingabefeld einfügen
+- **Verlauf** mit Suche und angehefteten Einträgen, alles im **Rex-Panel** per Rechtsklick aufs Tray-Symbol
 - **Webseiten in Teilen**, die eine KI lesen kann
 - **PNG und PDF** mit einem Klick
 
@@ -80,11 +82,23 @@ Bereich aufziehen, fertig. Der erkannte Text liegt sofort in der Zwischenablage.
 
 Kopieren, **Strg + Umschalt + F7** drücken, einfügen. Rex schwärzt Schlüssel und Passwörter, faltet wiederholte Zeilen und Bibliotheks-Stacktraces und sagt dir kurz, was er gemacht hat. Das Original bleibt im Verlauf.
 
+### Alles mit einem Rechtsklick: das Rex-Panel
+
+<img src="assets/panel.png" alt="Rex-Panel mit Kacheln für jede Aufnahme, den letzten Bildern, dem Verlauf mit Suche und dem Korb" width="360" align="right">
+
+Ein **Rechtsklick** auf Rex öffnet das Panel direkt über der Taskleiste: Kacheln für jede Aufnahme, deine letzten Bilder (alle neun in einer Galerie), der Verlauf mit einem Suchfeld, das beim Tippen filtert, und unten der **Korb**.
+
+**Ab in den Chat:** Mit **+** legst du Bilder und Texte in den Korb, oder du schaltest **Sammeln** ein, dann landet jede Aufnahme und jede Kopie darin, auch im Explorer kopierte Dateien. Dann **Einfügen** drücken und ins Eingabefeld deines Chats klicken: Rex fügt alles der Reihe nach ein, Bilder als Anhang, Texte als ein Block. Abgeschickt wird nichts, du tippst nur noch deine Frage. Der letzte Korb lässt sich zurückholen.
+
+Der Linksklick auf Rex bleibt deine Sofort-Aktion, zum Beispiel ein Bildausschnitt.
+
+<br clear="right">
+
 ### Einen Screenshot schwärzen
 
 <img src="assets/demo-redact.gif" alt="Screenshot einer Kontoübersicht aufnehmen und im Editor die IBAN schwärzen" width="100%">
 
-Nach dem Aufnehmen öffnet sich auf Wunsch der Editor: schwärzen, verpixeln, markieren, zuschneiden. Erst dann landet das Bild in der Zwischenablage oder als Datei.
+Nach dem Aufnehmen öffnet sich auf Wunsch der Editor: schwärzen, verpixeln, markieren, Text und Schrittnummern setzen, mit dem Spotlight hervorheben, zuschneiden. Erst dann landet das Bild in der Zwischenablage oder als Datei. Statt aufzuziehen kannst du auch einfach das Fenster unter der Maus anklicken, und die **Scroll-Aufnahme** nimmt ein langes Fenster als ein Bild auf.
 
 ### Ganze Webseiten (Browser-Erweiterung)
 
@@ -118,7 +132,7 @@ Lege in den Einstellungen deine Liste an (z. B. `Max Mustermann -> Person_A`). *
 | **Strg + Umschalt + Bild ↑ / ↓** | Im Verlauf blättern |
 | **Druck** (optional) | Übernimmt die Druck-Taste für Screenshots |
 
-Alle Kürzel lassen sich in den Einstellungen ändern, auch auf die Seitentasten der Maus. Die Standard-Kürzel sind so gewählt, dass sie mitten im Spiel nicht aus Versehen auslösen. Eine Übersicht zeigt der **Hotkey-Spickzettel** im Taskleisten-Menü.
+Alle Kürzel lassen sich in den Einstellungen ändern, auch auf die Seitentasten der Maus. Die Standard-Kürzel sind so gewählt, dass sie mitten im Spiel nicht aus Versehen auslösen. Eine Übersicht zeigt der **Hotkey-Spickzettel** in den Einstellungen unter **Über**. Die Verlaufssuche (**Strg + Umschalt + L**) gibt es auch im Rex-Panel.
 
 In der Browser-Erweiterung: **Alt + Umschalt + F** nimmt die ganze Seite auf.
 
@@ -141,7 +155,7 @@ Zusammenfassen und Umschreiben macht dein KI-Chat. ContextCruncher sorgt nur daf
 
 1. **[ContextCruncher.exe herunterladen](https://github.com/n-sig/ContextCruncher/releases/latest/download/ContextCruncher.exe)**. Der Link zeigt immer auf die neueste Version, speichere ihn gern als Lesezeichen.
 2. Die Datei in einen eigenen Ordner legen, z. B. `C:\ContextCruncher\`, und per Doppelklick starten. Es gibt nichts zu installieren.
-3. Rex erscheint unten rechts in der Taskleiste (eventuell unter dem kleinen Pfeil **^**). Ein **Rechtsklick** öffnet das Menü mit allen Funktionen. Beim ersten Start begrüßt dich ein kurzes Willkommensfenster.
+3. Rex erscheint unten rechts in der Taskleiste (eventuell unter dem kleinen Pfeil **^**). Ein **Rechtsklick** öffnet das Rex-Panel mit allen Funktionen. Beim ersten Start begrüßt dich ein kurzes Willkommensfenster.
 
 Für ein Update lädst du über denselben Link die neue Datei und ersetzt die alte. **Beenden:** Rechtsklick auf Rex, dann **Beenden**.
 
