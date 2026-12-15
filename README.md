@@ -9,7 +9,7 @@
 <a href="https://github.com/n-sig/ContextCruncher/releases/latest"><img src="https://img.shields.io/github/v/release/n-sig/ContextCruncher?style=flat-square&label=Version&color=d7191f" alt="Neueste Version"></a>
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 und 11">
 <img src="https://img.shields.io/badge/100%25-offline-2ea44f?style=flat-square" alt="100 % offline">
-<img src="https://img.shields.io/badge/kein%20Konto%20%C2%B7%20keine%20Installation-1f2328?style=flat-square" alt="Kein Konto, keine Installation">
+<img src="https://img.shields.io/badge/kein%20Konto%20%C2%B7%20keine%20Admin--Rechte-1f2328?style=flat-square" alt="Kein Konto, keine Admin-Rechte">
 <img src="https://img.shields.io/badge/Sprachen-DE%20%C2%B7%20EN%20%C2%B7%20RU%20%C2%B7%20ES%20%C2%B7%20ZH-1f2328?style=flat-square" alt="Fünf Sprachen">
 
 ### Text, Bilder und ganze Webseiten von deinem Bildschirm. Sauber in ChatGPT, Claude & Co.
@@ -153,11 +153,13 @@ Zusammenfassen und Umschreiben macht dein KI-Chat. ContextCruncher sorgt nur daf
 
 ## ⬇️ Herunterladen und starten
 
-1. **[ContextCruncher.exe herunterladen](https://github.com/n-sig/ContextCruncher/releases/latest/download/ContextCruncher.exe)**. Der Link zeigt immer auf die neueste Version, speichere ihn gern als Lesezeichen.
-2. Die Datei in einen eigenen Ordner legen, z. B. `C:\ContextCruncher\`, und per Doppelklick starten. Es gibt nichts zu installieren.
+1. Herunterladen, eins von beiden (die Links zeigen immer auf die neueste Version):
+   - **[Installer (empfohlen)](https://github.com/n-sig/ContextCruncher/releases/latest/download/ContextCruncher-Setup.exe)**: installiert Rex nur für dich, ohne Admin-Rechte, mit Startmenü-Eintrag und Deinstallation. Vor dem Start wird nichts entpackt.
+   - **[Portable exe](https://github.com/n-sig/ContextCruncher/releases/latest/download/ContextCruncher.exe)**: eine einzige Datei, nichts zu installieren. In einen eigenen Ordner legen, z. B. `C:\ContextCruncher\`.
+2. Den Installer ausführen oder die exe per Doppelklick starten.
 3. Rex erscheint unten rechts in der Taskleiste (eventuell unter dem kleinen Pfeil **^**). Ein **Rechtsklick** öffnet das Rex-Panel mit allen Funktionen. Beim ersten Start begrüßt dich ein kurzes Willkommensfenster.
 
-Für ein Update lädst du über denselben Link die neue Datei und ersetzt die alte. **Beenden:** Rechtsklick auf Rex, dann **Beenden**.
+Für ein Update führst du den neuen Installer aus (er bittet dich, Rex vorher zu beenden) oder ersetzt die portable exe durch die neue. **Beenden:** Rechtsklick auf Rex, dann **Beenden**.
 
 <details>
 <summary><b>⚠️ Windows zeigt eine blaue Warnung („Der Computer wurde durch Windows geschützt“)</b></summary>
@@ -239,7 +241,7 @@ ContextCruncher nutzt die Texterkennung von Windows. Sie liest die Sprachen, der
 <details>
 <summary><b>Wie werde ich ContextCruncher wieder los?</b></summary>
 <br>
-Rechtsklick auf Rex, <b>Beenden</b>, dann die <code>.exe</code> löschen. Wer auch die Einstellungen entfernen will, löscht den Ordner <code>%APPDATA%\ContextCruncher</code>. Falls du die Druck-Taste übernommen hattest, schalte das vorher in den Einstellungen aus.
+Installer: in den Windows-Einstellungen unter <b>Apps</b> ContextCruncher deinstallieren. Portable exe: Rechtsklick auf Rex, <b>Beenden</b>, dann die <code>.exe</code> löschen. Die Einstellungen bleiben in beiden Fällen erhalten. Wer auch die Einstellungen entfernen will, löscht den Ordner <code>%APPDATA%\ContextCruncher</code>. Falls du die Druck-Taste übernommen hattest, schalte das vorher in den Einstellungen aus.
 </details>
 
 ---
